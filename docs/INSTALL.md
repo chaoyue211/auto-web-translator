@@ -36,6 +36,12 @@ Edge 用户：打开 `edge://extensions/`，开启“开发人员模式”，点
 **移动或删除文件夹后扩展失效**
 Chrome 按文件夹路径加载扩展。把文件夹移回原路径，或在 `chrome://extensions/` 移除后重新加载。
 
+## 其他浏览器能用吗
+
+这是一个标准 Chrome MV3 扩展。基于 Chromium 的桌面浏览器（Edge、Brave、Vivaldi、Opera、夸克 PC 版等）理论上都支持，但各家的“开发者模式”入口不同。夸克需要先在“关于夸克”连续点版本号 7 次打开**夸克实验室**，开启**扩展支持**后才能在 `quark://extensions` 加载。
+
+完整兼容性说明见 [docs/BROWSERS.md](BROWSERS.md)。Safari 与 Firefox 不支持本扩展；手机浏览器通常不能加载。
+
 ## 上架后的“一键安装”
 
 Chrome Web Store 审核通过后，把商店链接发给朋友，点“添加至 Chrome”即可，不需要开发者模式，也不会出现“开发者模式扩展程序”提示。

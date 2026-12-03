@@ -118,6 +118,7 @@ bash scripts/package.sh
 
 - GitHub 上传、打标签、自动生成 Release：见 [docs/PUBLISH.md](docs/PUBLISH.md)，或运行 `bash scripts/publish-github.sh`（按提示输入 PAT）。
 - 给朋友的 4 步安装说明：见 [docs/INSTALL.md](docs/INSTALL.md)。
+- Chrome / Edge / 夸克等浏览器兼容性：见 [docs/BROWSERS.md](docs/BROWSERS.md)。
 - Chrome Web Store 上架材料：见 [store/LISTING.md](store/LISTING.md)。
 
 ## 发布到 Chrome 应用商店
@@ -139,9 +140,12 @@ bash scripts/package.sh
 ├── popup.js
 ├── icons/
 ├── screenshots/
+├── docs/INSTALL.md
+├── docs/PUBLISH.md
+├── docs/BROWSERS.md
 ├── store/LISTING.md
 ├── scripts/package.sh
-├── .github/workflows/release.yml
+├── scripts/publish-github.sh
 ├── README.md
 ├── PRIVACY.md
 ├── CHANGELOG.md
