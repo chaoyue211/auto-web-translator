@@ -87,7 +87,7 @@ Chrome 安装时会提示“读取和更改您在所有网站上的数据”，�
 
 ```bash
 # 1. 克隆
-git clone https://github.com/<your-name>/auto-web-translator.git
+git clone https://github.com/chaoyue211/auto-web-translator.git
 cd auto-web-translator
 
 # 2. 语法检查
@@ -116,7 +116,7 @@ bash scripts/package.sh
 
 ## 发布与分享
 
-- GitHub 上传、打标签、自动生成 Release：见 [docs/PUBLISH.md](docs/PUBLISH.md)。
+- GitHub 上传、打标签、自动生成 Release：见 [docs/PUBLISH.md](docs/PUBLISH.md)，或运行 `bash scripts/publish-github.sh`（按提示输入 PAT）。
 - 给朋友的 4 步安装说明：见 [docs/INSTALL.md](docs/INSTALL.md)。
 - Chrome Web Store 上架材料：见 [store/LISTING.md](store/LISTING.md)。
 

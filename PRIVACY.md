@@ -36,7 +36,7 @@
 
 如有隐私问题，请在项目的 GitHub Issues 中提出：
 
-`https://github.com/<your-name>/auto-web-translator/issues`
+`https://github.com/chaoyue211/auto-web-translator/issues`
 
 ---
 
@@ -75,4 +75,4 @@ The extension has no user accounts, does not persist page content in a local dat
 
 Please open an issue at:
 
-`https://github.com/<your-name>/auto-web-translator/issues`
+`https://github.com/chaoyue211/auto-web-translator/issues`

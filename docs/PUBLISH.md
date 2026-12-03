@@ -1,6 +1,27 @@
 # 发布到 GitHub 与分享给朋友
 
+## 零、不要用账号密码推送
+
+GitHub 已不支持用账号密码做 Git 操作。请使用 **Personal Access Token（PAT）** 或浏览器授权，不要在任何脚本、remote URL、聊天里保存密码。
+
+如果密码已经发出去，请立刻到 <https://github.com/settings/security> 修改密码，并开启两步验证。
+
 ## 一、上传到 GitHub
+
+### 最快：一条命令
+
+先创建 PAT：打开 <https://github.com/settings/tokens/new>，勾选 `repo`，设置 7 天过期，生成后复制。
+
+然后运行：
+
+```bash
+cd /Users/chaoyue/Desktop/dsp/auto-web-translator-gui
+bash scripts/publish-github.sh
+```
+
+脚本会提示输入 token（不回显），自动创建 `chaoyue211/auto-web-translator`、推送 `main`、推送 `v1.0.0` 标签并触发 Release 工作流。token 不会写入 remote 或文件。
+
+### 手动方式
 
 ### 1. 在 GitHub 创建空仓库
 
@@ -12,12 +33,12 @@
 
 ### 2. 替换仓库占位符
 
-把项目里的 `<your-name>` 替换成你的 GitHub 用户名（macOS）：
+把项目里的 `chaoyue211` 替换成你的 GitHub 用户名（macOS）：
 
 ```bash
 cd /Users/chaoyue/Desktop/dsp/auto-web-translator-gui
-grep -rl '<your-name>' . --exclude-dir=.git --exclude-dir=dist | while read -r f; do
-  sed -i '' 's/<your-name>/你的GitHub用户名/g' "$f"
+grep -rl 'chaoyue211' . --exclude-dir=.git --exclude-dir=dist | while read -r f; do
+  sed -i '' 's/chaoyue211/你的GitHub用户名/g' "$f"
 done
 ```
 

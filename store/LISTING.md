@@ -15,7 +15,7 @@
 - **截图**：
   - `screenshots/store-page-1280x800.png`（1280×800）
   - `screenshots/store-rich-1280x800.png`（1280×800）
-- **隐私政策 URL**：`https://github.com/<your-name>/auto-web-translator/blob/main/PRIVACY.md`
+- **隐私政策 URL**：`https://github.com/chaoyue211/auto-web-translator/blob/main/PRIVACY.md`
 
 ## 详细说明
 
