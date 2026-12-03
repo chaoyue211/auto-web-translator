@@ -1,6 +1,8 @@
 # 给朋友的安装说明
 
-> 把这个文件链接和 Release 下载链接一起发给朋友即可。Chrome 不允许网页直接“一键安装”本地扩展，所以未上架商店前需要 4 步手动加载；上架 Chrome Web Store 后才是真正的一键安装。
+> 把 Release 下载链接发给朋友即可：https://github.com/chaoyue211/auto-web-translator/releases/latest
+>
+> Chrome 不允许网页直接“一键安装”本地扩展，所以未上架商店前需要 4 步手动加载；上架 Chrome Web Store 后才是真正的一键安装。
 
 ## 你需要
 
