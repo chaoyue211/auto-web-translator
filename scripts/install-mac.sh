@@ -18,8 +18,10 @@ echo "== 1/3 准备稳定的安装目录"
 mkdir -p "$(dirname "$DEST")"
 rm -rf "$DEST"
 mkdir -p "$DEST"
-cp -R "$SRC/." "$DEST/"
-rm -rf "$DEST/.git" "$DEST/dist" "$DEST/.DS_Store"
+# 只复制运行所需文件，避免把 docs/policies/源码备份一起塞进扩展目录
+cp "$SRC/manifest.json" "$SRC/background.js" "$SRC/content.js" "$SRC/content.css" \
+   "$SRC/popup.html" "$SRC/popup.js" "$DEST/"
+cp -R "$SRC/icons" "$DEST/"
 printf '%s\n' "$DEST" > "$MARKER"
 echo "   扩展目录：$DEST"
 if [ ! -f "$DEST/manifest.json" ]; then
@@ -65,7 +67,8 @@ printf '%b' "$FOUND" | while IFS='|' read -r app scheme; do
   echo "   手动最小步骤（无法省略）："
   echo "     1) 在打开的页面右上角打开「开发者模式」"
   echo "     2) 点「加载已解压的扩展程序」"
-  echo "     3) 在文件选择框按 Shift+Command+G，粘贴：$DEST，回车"
+  echo "     3) 在文件选择框按 Shift+Command+G，粘贴目录后回车："
+  echo "        $DEST"
   open -a "$app" "$scheme://extensions/" 2>/dev/null || echo "   无法自动打开 $scheme://extensions/，请手动输入该地址"
 done
 
